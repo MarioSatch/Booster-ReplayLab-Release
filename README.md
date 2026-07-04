@@ -6,7 +6,7 @@ Play your matches — Booster records them in the background with minimal perfor
 impact, detects rounds and results automatically, and builds a searchable replay
 library with a per-player event timeline you can click to jump to any moment.
 
-**Supported games:** Street Fighter 6 · Tekken 8 · 2XKO
+**Supported games:** Street Fighter 6 · Tekken 8 (coming soon) · 2XKO (coming soon)
 
 ## Features
 
